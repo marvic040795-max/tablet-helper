@@ -1,0 +1,30 @@
+restarting adbd as root
+Physical size: 1200x1920
+Physical density: 320
+Performing Streamed Install
+Success
+Starting: Intent { cmp=com.tablethelper.app/.MainActivity (has extras) }
+Starting: Intent { cmp=com.tablethelper.app/.MainActivity (has extras) }
+Warning: Activity not started, its current task has been brought to the front
+max 15
+OK   деление 7: уровень 11
+OK   плюс: уровень 12
+OK   минус: уровень 11
+OK   без звука: уровень 0
+OK   вернуть звук: уровень 11
+OK   деление 10: уровень 15
+OK   деление 1: уровень 2
+OK   деление 4: уровень 6
+OK   подпись 40 %, шторка осталась открыта
+OK   громкость изменена извне, панель обновилась
+OK   21 %: молчит
+OK   20 %: окно появилось
+OK   окно закрылось
+OK   19 %: молчит
+OK   10 %: напомнило
+OK   на зарядке окно закрылось само
+--- перезагрузка
+OK   после перезагрузки служба работает сама
+Starting: Intent { cmp=com.tablethelper.app/.MainActivity }
+OK   запомнило заряд при выключении
+ИТОГ: всё прошло
