@@ -27,8 +27,8 @@
     <string name="open_settings">Открыть настройки</string>
     <string name="done">Уже сделал</string>
     <string name="warnings">Предупреждения о заряде</string>
-    <string name="first">Предупредить, когда останется</string>
-    <string name="second">Напомнить ещё раз, когда останется</string>
+    <string name="first">Предупредить при заряде</string>
+    <string name="second">Напомнить ещё раз при</string>
     <string name="sound">Звук предупреждения</string>
     <string name="sound_text">Играет с громкостью будильника, даже если видео приглушено</string>
     <string name="test">Показать предупреждение</string>

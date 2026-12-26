@@ -1,0 +1,38 @@
+name: Проверка подписанного APK и выпуск
+on:
+  push:
+    branches: [main]
+    paths: ['dist/**']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Подпись
+        run: |
+          mkdir -p out && cp dist/tablet-helper.apk out/
+          "$(ls -d $ANDROID_HOME/build-tools/3* | sort -V | tail -1)/apksigner" verify --print-certs -v out/tablet-helper.apk
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 26
+          target: default
+          arch: x86
+          profile: Nexus 7 2013
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash ci/check.sh
+      - if: always()
+        run: |
+          mkdir -p shots && cd shots
+          git init -q -b screens && git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Скриншоты выпуска" --allow-empty
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" screens
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          V=$(sed -n "s/.*versionName '\(.*\)'/\1/p" app/build.gradle)
+          gh release create "v$V" out/tablet-helper.apk --target "$GITHUB_SHA" --title "Громкость и заряд $V" --notes "Для планшетов и телефонов с Android 8 и новее."
