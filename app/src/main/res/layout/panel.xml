@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:background="@drawable/panel_bg" android:orientation="vertical"
+    android:paddingStart="12dp" android:paddingTop="8dp" android:paddingEnd="12dp" android:paddingBottom="6dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal">
+        <ImageView android:id="@+id/mute" android:layout_width="46dp" android:layout_height="match_parent" android:background="@drawable/btn_secondary" android:scaleType="center" android:src="@drawable/ic_mute" />
+        <ImageView android:id="@+id/down" android:layout_width="46dp" android:layout_height="match_parent" android:layout_marginStart="6dp" android:layout_marginEnd="4dp" android:background="@drawable/btn_secondary" android:contentDescription="@string/quieter" android:scaleType="center" android:src="@drawable/ic_minus" />
+        <ImageView android:id="@+id/s1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitXY" android:src="@drawable/seg_off" />
+        <ImageView android:id="@+id/s2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitXY" android:src="@drawable/seg_off" />
+        <ImageView android:id="@+id/s3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitXY" android:src="@drawable/seg_off" />
+        <ImageView android:id="@+id/s4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitXY" android:src="@drawable/seg_off" />
+        <ImageView android:id="@+id/s5" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitXY" android:src="@drawable/seg_off" />
+        <ImageView android:id="@+id/s6" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitXY" android:src="@drawable/seg_off" />
+        <ImageView android:id="@+id/s7" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitXY" android:src="@drawable/seg_off" />
+        <ImageView android:id="@+id/s8" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitXY" android:src="@drawable/seg_off" />
+        <ImageView android:id="@+id/s9" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitXY" android:src="@drawable/seg_off" />
+        <ImageView android:id="@+id/s10" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:scaleType="fitXY" android:src="@drawable/seg_off" />
+        <ImageView android:id="@+id/up" android:layout_width="46dp" android:layout_height="match_parent" android:layout_marginStart="4dp" android:background="@drawable/btn_secondary" android:contentDescription="@string/louder" android:scaleType="center" android:src="@drawable/ic_plus" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:orientation="horizontal">
+        <TextView android:id="@+id/volume" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/text" android:textSize="14sp" android:textStyle="bold" />
+        <TextView android:id="@+id/battery" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text2" android:textSize="14sp" />
+    </LinearLayout>
+</LinearLayout>

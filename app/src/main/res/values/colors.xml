@@ -1,0 +1,13 @@
+<resources>
+    <color name="accent">#1F6FC4</color>
+    <color name="page">#F1F3F5</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text">#1D2126</color>
+    <color name="text2">#5A636E</color>
+    <color name="line">#E1E5E9</color>
+    <color name="control">#E3E7EB</color>
+    <color name="seg_off">#D3D9DF</color>
+    <color name="danger">#B3261E</color>
+    <color name="ok_text">#1E6B34</color>
+    <color name="warn_text">#7A4B00</color>
+</resources>
